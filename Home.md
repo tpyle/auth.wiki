@@ -20,6 +20,7 @@ import "github.com/tpyle/auth/v2"
 - **JWKS endpoint** so other services can verify tokens with any standard JWT library.
 - **In-memory stores** for tests, examples and single-instance deployments.
 - **Passkeys (FIDO2/WebAuthn)** through the separate [`github.com/tpyle/auth/passkey`](Passkeys) module, which issues the same tokens as a password login.
+- **OpenID Connect login** (Google, Okta, Keycloak, Entra ID, ...) through the separate [`github.com/tpyle/auth/oidc`](OpenID-Connect) module.
 - Dependencies: `golang-jwt/jwt/v5`, `google/uuid`, `golang.org/x/crypto`. No dependency on any configuration library.
 
 ## Pages
@@ -34,4 +35,5 @@ import "github.com/tpyle/auth/v2"
 | [Error Handling](Error-Handling) | Every sentinel error and how to map it to HTTP statuses |
 | [Security](Security) | Hashing parameters, cryptographic choices, deployment advice |
 | [Passkeys](Passkeys) | Passwordless login with passkeys and FIDO2 security keys (the `passkey` module) |
+| [OpenID Connect](OpenID-Connect) | Login through external providers (the `oidc` module) |
 | [Migrating from v1](Migrating-from-v1) | API mapping and behavior changes from v1 |
